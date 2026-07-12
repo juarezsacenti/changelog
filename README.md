@@ -13,9 +13,9 @@ Led, end-to-end, the design and delivery of a **state-based alerting subsystem**
 - Stack: **Python**, **Google Cloud Spanner**, **Apache Kafka**, event-driven domain layer.
 - Translated an ambiguous, multi-variable problem (alert status aggregated by asset, sensor, and maintenance technique over time) into a clear technical specification that decomposed the work into independently shippable increments.
 - Applied the **transactional outbox** pattern, incremental and reversible deploys behind **feature flags**, and a detection → correction → cleanup loop for production data recovery.
-- Authored **140+ merged pull requests** and reviewed **260+ PRs**, acting as a de-facto infrastructure/IaC gatekeeper for the department.
 
 ### Platform & CI/CD
+- Authored **140+ merged pull requests** and reviewed **260+ PRs**, acting as a de-facto infrastructure/IaC gatekeeper for the department.
 - Drove a **security-hardening migration** of the organization's CI/CD pipelines from deprecated app passwords to scoped, rotating access tokens — eliminating a deprecation/security risk across all automated pipelines.
 - Rolled out **Infrastructure-as-Code dry-run automation** (Terraform + Google Cloud Build) across every engineering team, giving fast feedback before apply.
 - Provisioned and operated production infrastructure as code (managed databases, messaging, feature flags, access control with least privilege).
